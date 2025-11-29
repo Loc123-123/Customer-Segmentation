@@ -9,13 +9,13 @@ import matplotlib.pyplot as plt
 
 dataset = pd.read_csv('Mall_Customers.csv')
 
-'''ohe = OneHotEncoder(sparse_output=False)
+ohe = OneHotEncoder(sparse_output=False)
 gender = ohe.fit_transform(dataset[['Gender']])
 
 gender_name = ohe.get_feature_names_out(['Gender'])
 gender_df = pd.DataFrame(gender, columns=gender_name)
 
-dataset = pd.concat([dataset.drop(columns=['Gender']), gender_df], axis=1)'''
+dataset = pd.concat([dataset.drop(columns=['Gender']), gender_df], axis=1)
 
 dataset = dataset.values
 
